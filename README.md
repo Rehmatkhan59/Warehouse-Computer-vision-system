@@ -10,22 +10,19 @@
 An intelligent computer vision system that detects and tracks objects in real-time, designed for warehouse environments. Features multi-object tracking, scene analysis and collision detection.
 
 **Key Features:**
-- Real-time object detection (30+ FPS)
-- Multi-object tracking with persistent IDs
-- Smart scene analysis and alerts
-- REST API for easy integration
-- GPU acceleration support
+ Real-time object detection (30+ FPS)
+ Multi-object tracking with persistent IDs
+ Smart scene analysis and alerts
+ REST API for easy integration
+ GPU acceleration support
 
-## Demo
-
-https://github.com/user-attachments/assets/your-demo-video.mp4
 
 ## Quick Start
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/warehouse-vision-system.git
-cd warehouse-vision-system
+git clone https://github.com/Rehmatkhan59/Warehouse-Computer-vision-system.git
+cd Warehouse-Computer-vision-system
 
 # Install dependencies
 pip install -r requirements.txt
@@ -89,11 +86,11 @@ IMAGE_SIZE = 640
 python main.py --help
 
 Options:
-  --source        Video source (0 for webcam, path for video)
-  --output        Output video path (optional)
-  --no-display    Run without GUI
-  --tracking      Enable object tracking
-  --save-detections  Save results to JSON
+  source        Video source (0 for webcam, path for video)
+  output        Output video path (optional)
+  no-display    Run without GUI
+  tracking      Enable object tracking
+  save-detections  Save results to JSON
 ```
 
 ## Project Structure
@@ -155,9 +152,8 @@ MIT License - see [LICENSE](LICENSE)
 
 ## Contact
 
-**LinkedIn:** [Your Profile](https://linkedin.com/in/yourprofile)  
-**Email:** your.email@example.com  
-**Portfolio:** [yourportfolio.com](https://yourportfolio.com)
+**LinkedIn:** [Profile](www.linkedin.com/in/rehmatkhan59)  
+**Portfolio:** [Portfolio](https://rehmat-portfolio1.vercel.app/)
 
 ---
 
