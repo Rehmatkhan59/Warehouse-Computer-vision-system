@@ -1,0 +1,38 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/*
+data/processed/*
+data/models/*.pt
+!.gitkeep
+
+# Environment
+.env
+
+# System
+.DS_Store
+Thumbs.db
